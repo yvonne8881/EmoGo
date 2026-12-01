@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+backend/.venv/
+backend/.env
+backend/cat.env
+__pycache__/
+*.py[cod]
+.DS_Store
+
+.Rhistory
+AGENTS.md
